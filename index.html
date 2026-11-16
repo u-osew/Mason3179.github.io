@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>uosew - Home</title>
+
+<link rel="stylesheet" href="stars.css">
 <link rel="shortcut icon" href="./media/0124.ico">
+
 <style>
 /* Sleek custom scrollbar styling */
 ::-webkit-scrollbar {
@@ -167,17 +170,14 @@ body::before {
   background-position: center 0px;
   animation: bottomGradientBounce 6s ease-in-out infinite;
   will-change: background-position;
-  z-index: 0;
+  z-index: -1;
   pointer-events: none;
 }
 
 /* Ensure content sits above the gradient layer */
 body > * { position: relative; z-index: 1; }
 
-@keyframes bottomGradientBounce {
-  0%, 100% { background-position: center 0px; }
-  50% { background-position: center 100px; }
-}
+
 
 .content {
   margin: 20px auto 50px;
@@ -1033,22 +1033,16 @@ body > * { position: relative; z-index: 1; }
   <!-- <div class="bonegrown-ad" style="translate:0px -40px;">
     <iframe width="560" height="315" src="https://www.youtube.com/embed/5yyx0LPz8qM?si=sSO9h2FmiBAOELk8&amp;start=4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div> -->
-<div class="bonegrown-ad">
-  
-      <h1 >
-      <a href="https://store.steampowered.com/app/4756390/Skeleton_Snap/" >Skeleton Snap is now available on Steam!</a>
-    </h1>
-
-</div>
-  
-
 
   <div class="bonegrown-ad">
 
     <img src="media/BONEGROWN/bonespinner.gif" style="pointer-events: none; translate:-200px;">
     
-    <h1 >
-      <a href="https://uosew.itch.io/bonegrown-v00" >BONEGROWN! PLAY NOW!</a>
+    <h1 style="text-align: center;">
+      <a href="https://store.steampowered.com/app/4756390/Skeleton_Snap/" style="color:#FFAA00" >Skeleton Snap is now available on Steam!</a>
+      <br> 
+      <br>
+      <a href="https://uosew.itch.io/bonegrown-v00" style="color:#FFAA00" >Play Bonegrown!</a>
     </h1>
     
     <img src="media/BONEGROWN/bonewinner.gif" style="pointer-events: none;translate:200px;">
@@ -1076,6 +1070,9 @@ body > * { position: relative; z-index: 1; }
   </div>
 </div>
 
+
+
+<script src="stars.js"></script>
 <script>
 // Hamburger Menu Functionality
 const hamburger = document.getElementById('hamburger');
