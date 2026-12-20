@@ -565,6 +565,26 @@ body > * { position: relative; z-index: 1; }
   display: none !important;
 }
 
+    
+.video-wrapper {
+  position: relative; /* Required for z-index to work */
+  z-index: 100;       /* Higher number brings it in front */
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}    
+    
 /* Zoom Overlay Styles */
 .zoom-overlay { 
   position:fixed; 
@@ -1034,20 +1054,25 @@ body > * { position: relative; z-index: 1; }
     <iframe width="560" height="315" src="https://www.youtube.com/embed/5yyx0LPz8qM?si=sSO9h2FmiBAOELk8&amp;start=4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div> -->
 
+<!--
   <div class="bonegrown-ad">
 
-    <img src="media/BONEGROWN/bonespinner.gif" style="pointer-events: none; translate:-200px;">
     
     <h1 style="text-align: center;">
+        
+        <div class="video-wrapper">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/OePp6Jy87qo?si=crnsA5VPVyaKsJ4f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        
       <a href="https://store.steampowered.com/app/4756390/Skeleton_Snap/" style="color:#FFAA00" >Skeleton Snap is now available on Steam!</a>
       <br> 
-      <br>
-      <a href="https://uosew.itch.io/bonegrown-v00" style="color:#FFAA00" >Play Bonegrown!</a>
     </h1>
     
-    <img src="media/BONEGROWN/bonewinner.gif" style="pointer-events: none;translate:200px;">
+      <h1></h1>
+          
 
   </div>
+-->
 
 
   <!-- Project Gallery -->
@@ -1117,6 +1142,18 @@ document.addEventListener('DOMContentLoaded', () => {
 // Projects array
 const projects=[
 
+
+  {title:"BONEGROWN!", 
+  
+  yearSemester:"Spring 2026", categories:["Projects"], description:"Bonegrown is a crass and crude, mean 'n' rude first person shoot 'em up. \n\nI led a team of 8 for the Otis Game Jam.\n We make the whole thing in 2 weeks! \n\n<a href='https://uosew.itch.io/bonegrown-v00' target='_blank' style='color: #66c0f4'>Try it out, if you dare!</a>", thumbnail:"media/BONEGROWN/BGPic.jpg", 
+  media:[
+  {type:"video",src:"https://www.youtube.com/embed/5yyx0LPz8qM?si=AYbiNvf8HXohZc3w&amp;start=31",title:"",description:"",hero:true},
+   {section:"Project Assets"},   
+  {type:"image",src:"media/BONEGROWN/Bonegrown Page Render.jpg",title:"Otis Art Book Contribution",description:"Bonegrown in the art book! Shoutout to the team!"},
+  ]},    
+    
+    
+    
 ////////////////////////////////////////////////////////////
   {title:"Stitchlings", 
   
@@ -1153,8 +1190,6 @@ const projects=[
     
   {title:"Crabulb", 
   
-   
-   
   yearSemester:"Summer 2023", categories:["Characters"], description:"\"This little amalgamation uses bioluminescence to navigate the nights, with the ability to discharge electricity through its prey via feeding appendages. Based on a ghost crab and a lightbulb.\n\nReceived Staff Pick on Sketchfab!\n\n<a href='https://sketchfab.com/3d-models/crabulb-rigged-eccf00581ba04a68a98a7fd52424c1a8' target='_blank' style='color: #66c0f4'>Download for Free! CC0!</a>", thumbnail:"media/Summer 23/Crabulb/crabulb_thumb.png", 
   media:[
   {type:"video",src:"https://sketchfab.com/models/eccf00581ba04a68a98a7fd52424c1a8/embed",title:"",description:"",hero:true},
