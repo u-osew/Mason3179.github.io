@@ -184,27 +184,23 @@ body > * { position: relative; z-index: 1; }
   padding: 0;
 }
 
-/* Header container for inline layout */
+.content a:link,
+.content a:visited {
+  color: #FFAA00;
+}
+
 .header-container {
-  position: relative;
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   align-items: center;
   padding: 0 1rem;
-  padding-top: 0rem;
-  margin-bottom: 2rem;
-  min-height: 200px;
-  gap: 2rem;
+  margin-bottom: 0.75rem;
 }
 
 .header-center {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
   pointer-events: none;
   z-index: 0;
 }
@@ -225,79 +221,6 @@ body > * { position: relative; z-index: 1; }
   max-width: 100%;
   height: auto;
   display: block;
-}
-
-
-
-/* Contact Section - Right Aligned */
-.contact-section {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  text-align: right;
-  position: relative;
-  z-index: 1;
-  margin-left: auto;
-  margin-right: 1rem;
-  max-width: 350px;
-  flex-shrink: 0;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 12px;
-  padding: 35px 40px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-  backdrop-filter: blur(12px);
-  transition: all 0.3s ease;
-}
-
-.contact-section h1 {
-  color: #FFAA00;
-  font-size: 2.5rem;
-  margin: 0 0 8px 0;
-  font-weight: 600;
-  letter-spacing: -0.5px;
-}
-
-.contact-section .subtitle {
-  color: #fff;
-  font-size: 1.1rem;
-  margin: 0 0 12px 0;
-  opacity: 0.85;
-  font-weight: 400;
-  line-height: 1.4;
-}
-
-.contact-section .blurb {
-  color: #fff;
-  font-size: 0.9rem;
-  margin: 0 0 24px 0;
-  opacity: 0.65;
-  font-weight: 300;
-  line-height: 1.5;
-}
-
-.contact-links {
-  display: flex;
-  flex-direction: row;
-  gap: 24px;
-  align-items: center;
-  justify-content: flex-end;
-  padding-top: 8px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.contact-link {
-  color: #AA1596;
-  text-decoration: none;
-  font-size: 1.1rem;
-  font-weight: 500;
-  transition: all 0.3s ease;
-  letter-spacing: 0.3px;
-}
-
-.contact-link:hover {
-  color: #FFAA00;
-  transform: translateX(-2px);
 }
 
 /* Gallery cards and portfolio sections */
@@ -584,6 +507,24 @@ body > * { position: relative; z-index: 1; }
   height: 100%;
   border: 0;
 }    
+
+.featured-video {
+  position: relative;
+  width: calc(100% - 2rem);
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto 1rem;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.featured-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
     
 /* Zoom Overlay Styles */
 .zoom-overlay { 
@@ -708,38 +649,8 @@ body > * { position: relative; z-index: 1; }
 
 /* Medium Screen Responsive - Adjust sizing for narrower screens */
 @media screen and (max-width: 1024px) {
-  .header-container {
-    align-items: flex-start;
-    gap: 1rem;
-  }
-
   .title-gif {
     max-width: 400px;
-  }
-
-  .contact-section {
-    max-width: 280px;
-    padding: 25px 30px;
-  }
-
-  .contact-section h1 {
-    font-size: 2rem;
-  }
-
-  .contact-section .subtitle {
-    font-size: 1rem;
-  }
-
-  .contact-section .blurb {
-    font-size: 0.85rem;
-  }
-
-  .contact-links {
-    gap: 15px;
-  }
-
-  .contact-link {
-    font-size: 1rem;
   }
 }
 
@@ -754,17 +665,13 @@ body > * { position: relative; z-index: 1; }
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    gap: 1.5rem;
     padding: 0 1rem;
-    min-height: auto;
+    margin-bottom: 0.5rem;
   }
 
   .header-center {
-    position: static;
-    transform: none;
     width: 100%;
     align-items: center;
-    gap: 1.5rem;
   }
 
   .tabs-container {
@@ -774,39 +681,6 @@ body > * { position: relative; z-index: 1; }
   .title-gif {
     max-width: 100%;
     width: 100%;
-  }
-
-  .contact-section {
-    position: static;
-    margin: 0;
-    max-width: 100%;
-    width: 100%;
-    align-items: center;
-    text-align: center;
-    padding: 20px 15px;
-  }
-
-  .contact-section h1 {
-    font-size: 2rem;
-  }
-
-  .contact-section .subtitle {
-    font-size: 1rem;
-  }
-
-  .contact-links {
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .contact-links > div {
-    align-items: center !important;
-  }
-
-  .contact-link {
-    font-size: 1.5rem;
   }
 
   .projects-section h2 {
@@ -1005,7 +879,7 @@ body > * { position: relative; z-index: 1; }
 <div class="menu-overlay" id="menuOverlay"></div>
 
 <div class="content">
-  <!-- Header Container: Text and GIF inline -->
+  <!-- Site title -->
   <div class="header-container">
     <div class="header-center">
       <div class="title-gif">
@@ -1021,59 +895,18 @@ body > * { position: relative; z-index: 1; }
         <!--button class="tab-button" data-category="products">Products</button-->
       <!-- </div> -->
     </div>
-    <section class="contact-section">
-      <h1>Mason G</h1>
-      <p class="blurb">Hi, I'm Mason! Also known upside down as uosew. I love video games, 3D Printing, and creating and giving. Enjoy!</p>
-      <p class="subtitle">☻</p>
-      <div class="contact-links">
-        <!-- <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px;">
-          <a href="https://www.linkedin.com/in/uosew/" class="contact-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <span style="font-size: 0.75rem; opacity: 0.5; color: #fff; font-weight: 400;">Mason Guderian</span>
-        </div> -->
-        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px;">
-          <a href="https://bsky.app/profile/uosew.com" class="contact-link">BlueSky</a>
-          <span style="font-size: 0.75rem; opacity: 0.5; color: #fff; font-weight: 400;"></span>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px;">
-          <a href="mailto:0uosew@gmail.com" class="contact-link">Email</a>
-          <span style="font-size: 0.75rem; opacity: 0.5; color: #fff; font-weight: 400;">0uosew@gmail.com</span>
-        </div>
-        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px;">
-          <a href="https://uosewshop.etsy.com" class="contact-link" target="_blank" rel="noopener noreferrer">Etsy</a>
-          <span style="font-size: 0.75rem; opacity: 0.5; color: #fff; font-weight: 400;">uosewshop</span>
-        </div>
-        </div>
-      </div>
-    </section>
   </div>
 
+  <section class="featured-video" aria-label="Featured video">
+    <iframe src="https://www.youtube.com/embed/OePp6Jy87qo?si=crnsA5VPVyaKsJ4f&amp;enablejsapi=1" title="Skeleton Snap video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  
 
+  
+  </section>
 
-
-  <!-- <div class="bonegrown-ad" style="translate:0px -40px;">
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/5yyx0LPz8qM?si=sSO9h2FmiBAOELk8&amp;start=4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-  </div> -->
-
-<!--
-  <div class="bonegrown-ad">
-
-    
-    <h1 style="text-align: center;">
-        
-        <div class="video-wrapper">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/OePp6Jy87qo?si=crnsA5VPVyaKsJ4f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-        
-      <a href="https://store.steampowered.com/app/4756390/Skeleton_Snap/" style="color:#FFAA00" >Skeleton Snap is now available on Steam!</a>
-      <br> 
+    <h1 style="text-align: center; padding: 15px 0 0; margin: 0 0 6px;">
+      <a href="https://store.steampowered.com/app/4756390/Skeleton_Snap/">Skeleton Snap V0 is available right now on Steam!</a>
     </h1>
-    
-      <h1></h1>
-          
-
-  </div>
--->
-
 
   <!-- Project Gallery -->
   <section class="projects-section">
@@ -1190,7 +1023,7 @@ const projects=[
     
   {title:"Crabulb", 
   
-  yearSemester:"Summer 2023", categories:["Characters"], description:"\"This little amalgamation uses bioluminescence to navigate the nights, with the ability to discharge electricity through its prey via feeding appendages. Based on a ghost crab and a lightbulb.\n\nReceived Staff Pick on Sketchfab!\n\n<a href='https://sketchfab.com/3d-models/crabulb-rigged-eccf00581ba04a68a98a7fd52424c1a8' target='_blank' style='color: #66c0f4'>Download for Free! CC0!</a>", thumbnail:"media/Summer 23/Crabulb/crabulb_thumb.png", 
+  yearSemester:"Summer 2023", categories:["Characters"], description:"\"This little amalgamation uses bioluminescence to navigate the nights, with the ability to discharge electricity through its prey via feeding appendages. Based on a ghost crab and a lightbulb.\n\nReceived Staff Pick on Sketchfab!\n\n<a href='https://sketchfab.com/3d-models/crabulb-rigged-eccf00581ba04a68a98a7fd52424c1a8' target='_blank' style='color: #66c0f4'>Download for Free!</a>", thumbnail:"media/Summer 23/Crabulb/crabulb_thumb.png", 
   media:[
   {type:"video",src:"https://sketchfab.com/models/eccf00581ba04a68a98a7fd52424c1a8/embed",title:"",description:"",hero:true},
   {type:"video",src:"media/Summer 23/Crabulb/Crabulb.mp4",title:"Close-up Shot",description:"This crabulb was caught on tape shortly after finishing its lunch, a bland piece of seaweed.",hero:true},
@@ -1373,7 +1206,17 @@ function createCardForProject(p, index){
 
   img.addEventListener("load",()=>{ requestAnimationFrame(()=>{ setTimeout(()=>card.classList.add("show"),index*80); }); });
   img.addEventListener("error",()=>card.classList.add("show"));
-  card.addEventListener("click",()=>openModal(p));
+  card.addEventListener("click",()=>{
+    const featuredVideo = document.querySelector(".featured-video iframe");
+    if(featuredVideo && featuredVideo.contentWindow){
+      featuredVideo.contentWindow.postMessage(JSON.stringify({
+        event:"command",
+        func:"pauseVideo",
+        args:[]
+      }),"https://www.youtube.com");
+    }
+    openModal(p);
+  });
   return card;
 }
 
